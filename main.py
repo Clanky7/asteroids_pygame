@@ -21,9 +21,11 @@ def main():
         
         screen.fill("black")
         player.draw(screen) 
+        player.update(dt)    
         pygame.display.flip()
         dt = clock.tick(60)/1000
-        player.draw(screen)        
+        player.update(dt) 
+                
         
 if __name__ == "__main__":
     main()
